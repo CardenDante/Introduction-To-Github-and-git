@@ -1,4 +1,4 @@
-# Introduction to Git and GitHub
+i# Introduction to Git and GitHub
 
 ## What is Git?
 
