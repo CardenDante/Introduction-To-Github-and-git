@@ -1,4 +1,4 @@
-# Introduction to Git and GitHub
+i# Introduction to Git and GitHub
 
 A beginner-friendly guide to help you use GitHub effectively in your learning journey — no prior programming experience required.
 
