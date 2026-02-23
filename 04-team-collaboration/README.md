@@ -185,6 +185,11 @@ This is a normal part of collaboration. Don't be afraid of conflicts — they ar
 ## What to Submit
 
 When you are done, your instructor will check the team repository for:
+Name: [Martin Mburu Kinyanjui]
+
+Date: February 24, 2026
+
+Status: I have successfully created a branch, edited a file, and committed my changes for this collaboration task.
 
 - [ ] The repository has a **clear README** with a table of contents and organized sections.
 - [ ] **Each team member** contributed their section through a **separate pull request** (visible in the Pull requests tab > Closed).
